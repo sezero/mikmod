@@ -1,6 +1,6 @@
 /* Localized versions of Info.plist keys */
 
 CFBundleName = "libmikmod";
-CFBundleShortVersionString = "libmikmod version 3.3.16";
-CFBundleGetInfoString = "libmikmod version 3.3.16";
+CFBundleShortVersionString = "libmikmod version 3.3.17";
+CFBundleGetInfoString = "libmikmod version 3.3.17";
 NSHumanReadableCopyright = "Copyright 1998-2026 Miodrag Vallat and others";

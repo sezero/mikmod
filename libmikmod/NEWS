@@ -1,7 +1,7 @@
 Summary of changes between libmikmod 3.3.16 and libmikmod 3.3.17:
 ========================================================================
 
-libmikmod v3.3.17 was released on ??. ??, 2026.
+libmikmod v3.3.17 was released on Nov. 28, 2026.
 
 - mmcmp depacker: fixed heap buffer overflow writes with crafted files.
 - xpk depacker: fixed oob reads with crafted files.
@@ -11,7 +11,7 @@ libmikmod v3.3.17 was released on ??. ??, 2026.
 
 Thanks to:
 - Thanks to 'tinkerwren' for bug reports and the patches
-- Thanks to Jeehoon Kim (@GitEffort at github) for unimod v5 bug reports
+- Thanks to Jeehoon Kim for unimod bug reports
 
 
 Summary of changes between libmikmod 3.3.15 and libmikmod 3.3.16:
